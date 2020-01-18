@@ -1,3 +1,4 @@
+# 鳩bot ドキュメント
 ## インストール方法
 
 * [Macにインストールする手順](https://github.com/nakkaa/hato-bot/wiki/01_インストール手順(Mac向け))
