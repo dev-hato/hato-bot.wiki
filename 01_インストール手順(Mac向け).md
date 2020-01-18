@@ -1,5 +1,15 @@
 鳩botをMac OS上にインストールする方法について記載します。
 
+## 対象バージョン
+
+* Version 0.2.0
+
+## 必要なもの
+* Slack API Token
+* Python3が動作すること
+
+## インストール手順
+
 1. このリポジトリをcloneします。
 ```
 git clone git@github.com:nakkaa/hato-bot.git
