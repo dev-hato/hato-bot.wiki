@@ -21,4 +21,4 @@ SLACKBOT_API_TOKEN=xoxb_xxxxxxxxx
 ```
 または `export SLACKBOT_API_TOKEN=xoxb_xxxxxxxxx` のように環境変数を指定しても動作します。
 
-5. `python ./run.py` します。
+5. `python3 ./run.py` します。
