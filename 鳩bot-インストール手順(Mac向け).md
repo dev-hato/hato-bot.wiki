@@ -13,7 +13,7 @@ virtualenv --no-site-packages hato
 source ./hato/bin/activate
 ```
 
-3. `pip install -r requirements.txt` を実行します。
+3. `pip3 install -r requirements.txt` を実行します。
 
 4. `.env` ファイルを作成し、SlackのAPI Tokenを記述します。
 ```
