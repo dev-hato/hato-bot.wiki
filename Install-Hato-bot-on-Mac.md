@@ -1,0 +1,21 @@
+hato-botのインストール方法について記載する。
+
+1. このリポジトリをcloneします。
+```
+git clone git@github.com:nakkaa/hato-bot.git
+cd hato-bot
+```
+2. virtualenvを作成します。
+```
+pip3 install virtualenv
+virtualenv --no-site-packages hato
+source ./hato/bin/activate
+```
+
+3. `.env` ファイルを作成し、SlackのAPI Tokenを記述します。
+```
+SLACKBOT_API_TOKEN=xoxb_xxxxxxxxx
+```
+または `export SLACKBOT_API_TOKEN=xoxb_xxxxxxxxx` のように環境変数を指定しても動作します。
+
+4. python ./run.py します。
