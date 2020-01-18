@@ -1,14 +1,8 @@
-# 鳩揚げbot 仕様検討ページ
-- botの仕様を検討するページ
+# インストール方法
 
-## 実装予定の機能
+* [Macにインストールする手順](https://github.com/nakkaa/hato-bot/wiki/01_インストール手順(Mac向け))
+* [Herokuにデプロイする手順](https://github.com/nakkaa/hato-bot/wiki/02_Herokuへデプロイする手順)
 
-```
-hato help ヘルプを表示する
-hato >< [文字列] 文字列を吹き出しで表示する
-hato 天気 [地名] 地名の天気予報を表示する
-```
+# 使い方
 
-## 今後考えること
-- テストをどう実装するか
-
+# バグや機能の要望について
