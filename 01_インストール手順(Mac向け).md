@@ -5,7 +5,7 @@
 * Version 1.0.3
 
 ## 必要なもの
-* Python3、Pipenv、Dockerが動作するPC
+* Git、Python3、Pipenv、Dockerが動作するPC
 * Slack API Token
 * Yahoo APIのトークン(雨雲情報を取得する場合必須)
 
