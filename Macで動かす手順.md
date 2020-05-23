@@ -7,8 +7,7 @@
 ## 必要なもの
 * Git、Python3、Pipenv、Dockerが動作するPC
 * Slack API Token ([Slack API Tokenの取得方法](https://github.com/nakkaa/hato-bot/wiki/Slack-API-Token%E3%81%AE%E5%8F%96%E5%BE%97%E6%96%B9%E6%B3%95))
-* Yahoo APIのトークン(雨雲情報を取得する場合必須)
-
+* Yahoo APIのトークン([Yahoo API Tokenの取得方法](https://github.com/nakkaa/hato-bot/wiki/Yahoo-API-Token%E3%81%AE%E5%8F%96%E5%BE%97%E6%96%B9%E6%B3%95))
 
 ## インストール手順
 
