@@ -17,8 +17,9 @@
 
 ## バグや機能の要望について
 
-バグや機能追加の要望がある場合は [Issues](https://github.com/nakkaa/hato-bot/issues/) の `New Issue` から報告してください。  
+* バグや機能追加の要望がある場合は [Issues](https://github.com/nakkaa/hato-bot/issues/) の `New Issue` から報告してください。  
 バグ報告する際は、再現手順、Botのバージョン番号、スクリーンショットがあると助かります。
+* プルリクエストも絶賛募集中です。
 
 ## その他
 
