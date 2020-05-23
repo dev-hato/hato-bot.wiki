@@ -8,7 +8,7 @@ Version 1.0.3
 ## 必要なもの
 鳩Botを動かすために、以下の3つを準備する必要があります。
 * Herokuのアカウント
-* Slack API Token ([Slack API Tokenの取得方法 · nakkaa/hato-bot Wiki](https://github.com/nakkaa/hato-bot/wiki/Slack-API-Token%E3%81%AE%E5%8F%96%E5%BE%97%E6%96%B9%E6%B3%95))
+* Slack API Token ([Slack API Tokenの取得方法](https://github.com/nakkaa/hato-bot/wiki/Slack-API-Token%E3%81%AE%E5%8F%96%E5%BE%97%E6%96%B9%E6%B3%95))
 * Yahoo API Token
 
 ## 実施手順
