@@ -12,8 +12,8 @@
 ## Botを動かしたい
 
 主に2種類あります。Herokuで動かす方法(簡単でおすすめ)と自分のPC上で動かす方法です。  
-* [Herokuにデプロイする手順](https://github.com/nakkaa/hato-bot/wiki/02_Herokuへデプロイする手順)
-* [Macにインストールする手順](https://github.com/nakkaa/hato-bot/wiki/01_インストール手順(Mac向け))
+* [Herokuで動かす手順](https://github.com/nakkaa/hato-bot/wiki/Heroku%E3%81%A7%E5%8B%95%E3%81%8B%E3%81%99%E6%89%8B%E9%A0%86)
+* [Macで動かす手順](https://github.com/nakkaa/hato-bot/wiki/Mac%E3%81%A7%E5%8B%95%E3%81%8B%E3%81%99%E6%89%8B%E9%A0%86)
 
 ## バグや機能の要望について
 
