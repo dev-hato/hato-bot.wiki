@@ -1,4 +1,4 @@
-鳩botをHerokuで動かす手順です。  
+鳩botを[Heroku](https://www.heroku.com/)で動かす手順です。  
 Herokuを使うことで面倒な環境構築をすることなく鳩botを使うことができます。
 
 ## 対象バージョン
