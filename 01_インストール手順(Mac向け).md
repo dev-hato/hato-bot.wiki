@@ -2,11 +2,13 @@
 
 ## 対象バージョン
 
-* Version 0.2.0
+* Version 1.0.3
 
 ## 必要なもの
+* Python3、Pipenv、Dockerが動作するPC
 * Slack API Token
-* Python3が動作すること
+* Yahoo APIのトークン(雨雲情報を取得する場合必須)
+
 
 ## インストール手順
 
@@ -16,19 +18,25 @@ git clone git@github.com:nakkaa/hato-bot.git
 cd hato-bot
 ```
 
-2. virtualenvを作成します。
+2. Pipenvで仮想環境を作成します。
 ```
-pip3 install virtualenv
-virtualenv --no-site-packages hato
-source ./hato/bin/activate
+pipenv install
 ```
 
-3. `pip3 install -r requirements.txt` を実行します。
-
-4. `.env` ファイルを作成し、SlackのAPI Tokenを記述します。
+3. `.env` ファイルを作成し、SlackのAPI TokenとPostgreSQLの認証情報、Yahoo APIのトークンを記述します。
 ```
 SLACKBOT_API_TOKEN=xoxb_xxxxxxxxx
+DATABASE_URL=postgres://postgres:password@localhost:5432/
+YAHOO_API_TOKEN=xxxxxxxxx
 ```
-または `export SLACKBOT_API_TOKEN=xoxb_xxxxxxxxx` のように環境変数を指定しても動作します。
 
-5. `python3 ./run.py` します。
+4. PostgreSQLを起動します。(Dockerの場合は以下のコマンドを実行します。)
+```
+cd ./setup
+docker-compose up -d
+cd ..
+```
+
+5. ターミナル上で、 `pipenv run python ./create_env.py` を実行しPostgreSQLにテーブルを作成します。
+
+6. ターミナル上で、 `pipenv run python ./run.py` を実行します。
