@@ -1,7 +1,7 @@
 鳩botでは雨雲情報を取得するため、[YOLP(地図):気象情報API - Yahoo!デベロッパーネットワーク](https://developer.yahoo.co.jp/webapi/map/openlocalplatform/v1/weather.html) を使用しています。  
-今回は、このAPIを使うためのTokenを取得する手順を説明します。
+今回は、このAPIを使うためのTokenを取得する方法を説明します。
 
-## 取得手順
+## 取得方法
 
 1. Yahoo! JAPAN IDを取得します。(既に持っている場合はスキップ可)
 2. [新しいアプリケーションを開発](https://e.developer.yahoo.co.jp/register) で情報を入力します。
