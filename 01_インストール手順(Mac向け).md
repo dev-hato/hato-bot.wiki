@@ -12,7 +12,7 @@
 
 ## インストール手順
 
-1. このリポジトリをcloneします。
+1. このリポジトリをcloneします。Gitが使えない場合は最新の安定版を[Releases · nakkaa/hato-bot](https://github.com/nakkaa/hato-bot/releases)からダウンロードし解凍します。
 ```
 git clone git@github.com:nakkaa/hato-bot.git
 cd hato-bot
