@@ -1,17 +1,17 @@
 鳩botをHerokuで動かす手順です。  
 Herokuを使うことで面倒な環境構築をすることなく鳩botを使うことができます。
 
-# 対象バージョン
+## 対象バージョン
 
 Version 1.0.3
 
-# 必要なもの
+## 必要なもの
 
 * Herokuのアカウント
-* Slack API Token
+* Slack API Token ([Slack API Tokenの取得方法 · nakkaa/hato-bot Wiki](https://github.com/nakkaa/hato-bot/wiki/Slack-API-Token%E3%81%AE%E5%8F%96%E5%BE%97%E6%96%B9%E6%B3%95))
 * Yahoo API Token
 
-# デプロイ手順
+## 実施手順
 
 1. ブラウザで [README](https://github.com/nakkaa/hato-bot/blob/master/README.md) を開きます。
 1. 紫色の `Deploy to Heroku` ボタンを押下します。
