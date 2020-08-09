@@ -1,3 +1,7 @@
+# 前提条件
+* 鳩bot v1.1からv2.0へアップグレードするユーザ
+
+# 手順
 1. Slack APIのページを開き、 `Update your app’s scopes` をクリックします。
 1. `Step 1: Select bot token scopes` で以下を選択します。
     * app_mentions:read
