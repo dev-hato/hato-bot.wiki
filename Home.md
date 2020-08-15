@@ -9,8 +9,7 @@
 
 ## 鳩botを動かす
 
-鳩botを動かす方法は主に2種類あります。  
-おすすめなのはHerokuで動かす方法です。
+鳩botを動かし方はHerokuで動かす方法と自分のPC上で動かす方法の2種類あります。
 
 詳しくは[README](https://github.com/dev-hato/hato-bot/tree/master)をお読みください。
 
